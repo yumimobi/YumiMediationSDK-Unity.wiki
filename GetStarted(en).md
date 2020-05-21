@@ -7,7 +7,7 @@ Integrating the YumiMediationSDK Mobile Ads Unity plugin into an app, which you 
 
      Xcode 10.0 or higher
 
-     iOS 8.0 and above
+     iOS 9.0 and above
 
      [CocoaPods](https://guides.cocoapods.org/using/getting-started.html)
 
@@ -48,7 +48,7 @@ The YumiMediationSDK Unity plugin is distributed with the [Unity Play Services R
 
 Follow the steps listed below to ensure your project includes the YumiMediationSDK Unity
 ## Deploy iOS 
-
+### Add Denpendency
 No procedure are required to integrate the YumiMediationSDK into a Unity project.
 
 The YumiMediationSDK Ads Unity plugin dependencies are listed in **Assets/YumiMediationSDK/Editor/YumiMobileAdsDependencies.xml**  .
@@ -56,62 +56,67 @@ iOS dependencies：
 
 ```xml
     <iosPods>
-        <iosPod name="YumiMediationSDK" version="4.5.1" minTargetSdk="8.0">
+        <iosPod name="YumiMediationSDK" version="4.6.0" minTargetSdk="9.0">
             <sources>
                 <source>https://github.com/CocoaPods/Specs</source>
             </sources>
         </iosPod>
         <!-- adapters -->
-        <iosPod name="YumiMediationAdapters/AdColony" version="4.5.1">
+        <iosPod name="YumiMediationAdapters/AdColony" version="4.6.0">
         </iosPod>
-        <iosPod name="YumiMediationAdapters/AdMob" version="4.5.1">
+        <iosPod name="YumiMediationAdapters/AdMob" version="4.6.0">
         </iosPod>
-        <iosPod name="YumiMediationAdapters/AppLovin" version="4.5.1">
+        <iosPod name="YumiMediationAdapters/Baidu" version="4.6.0">
         </iosPod>
-        <iosPod name="YumiMediationAdapters/Baidu" version="4.5.1">
+        <iosPod name="YumiMediationAdapters/Chartboost" version="4.6.0">
         </iosPod>
-        <iosPod name="YumiMediationAdapters/Chartboost" version="4.5.1">
+        <iosPod name="YumiMediationAdapters/Domob" version="4.6.0">
         </iosPod>
-        <iosPod name="YumiMediationAdapters/Domob" version="4.5.1">
+        <iosPod name="YumiMediationAdapters/Facebook" version="4.6.0">
         </iosPod>
-        <iosPod name="YumiMediationAdapters/Facebook" version="4.5.1">
+        <iosPod name="YumiMediationAdapters/GDT" version="4.6.0">
         </iosPod>
-        <iosPod name="YumiMediationAdapters/GDT" version="4.5.1">
+        <iosPod name="YumiMediationAdapters/InMobi" version="4.6.0">
         </iosPod>
-        <iosPod name="YumiMediationAdapters/InMobi" version="4.5.1">
+        <iosPod name="YumiMediationAdapters/IronSource" version="4.6.0">
         </iosPod>
-        <iosPod name="YumiMediationAdapters/IronSource" version="4.5.1">
+        <iosPod name="YumiMediationAdapters/Unity" version="4.6.0">
         </iosPod>
-        <iosPod name="YumiMediationAdapters/Unity" version="4.5.1">
+        <iosPod name="YumiMediationAdapters/Vungle" version="4.6.0">
         </iosPod>
-        <iosPod name="YumiMediationAdapters/Vungle" version="4.5.1">
+        <iosPod name="YumiMediationAdapters/Mintegral" version="4.6.0">
         </iosPod>
-        <iosPod name="YumiMediationAdapters/Mintegral" version="4.5.1">
+        <iosPod name="YumiMediationAdapters/OneWay" version="4.6.0">
         </iosPod>
-        <iosPod name="YumiMediationAdapters/OneWay" version="4.5.1">
+        <iosPod name="YumiMediationAdapters/AtmosplayAds" version="4.6.0">
         </iosPod>
-        <iosPod name="YumiMediationAdapters/AtmosplayAds" version="4.5.1">
+        <iosPod name="YumiMediationAdapters/TapjoySDK" version="4.6.0">
         </iosPod>
-        <iosPod name="YumiMediationAdapters/TapjoySDK" version="4.5.1">
+        <iosPod name="YumiMediationAdapters/InneractiveAdSDK" version="4.6.0">
         </iosPod>
-         <iosPod name="YumiMediationAdapterBytedance" version="4.5.1">
+        <iosPod name="YumiMediationAdapters/PubNative" version="4.6.0">
         </iosPod>
-        <iosPod name="YumiMediationAdapters/InneractiveAdSDK" version="4.5.1">
+        <iosPod name="YumiMediationAdapterBytedance" version="4.6.0">
         </iosPod>
-        <iosPod name="YumiMediationAdapters/PubNative" version="4.5.1">
+        <iosPod name="YumiMediationAdapterAppLovin" version="4.6.0">
         </iosPod>
         <!-- debugCenter -->
-        <iosPod name="YumiMediationDebugCenter-iOS" version="4.5.1">
+        <iosPod name="YumiMediationDebugCenter-iOS" version="4.6.0">
         </iosPod>
     </iosPods>
 ```
 
-e.g., Delete `AdMob`, Delete `<iosPod name="YumiMediationAdapters/AdMob" version="4.5.1"></iosPod>`  
+e.g., Delete `AdMob`, Delete `<iosPod name="YumiMediationAdapters/AdMob" version="4.6.0"></iosPod>`  
 
 Complete the above procedure, Open **xcworkspace** project.
 
 **Note: Use CocoaPods to identify iOS dependencies. CocoaPods runs as a post-build process step.**
 **Note: CocoaPods will auto download the thirdparty network's SDK, you don't need add it by manual.**
+
+### Add language configuration (only for BytedanceAds)
+Note: if the application does not support multiple languages, you need to configure your own default language so that the SDK supports the corresponding language.
+
+![](resources/language_setting.png)
 
 ## Deploy Android 
 
