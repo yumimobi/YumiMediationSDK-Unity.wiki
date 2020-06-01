@@ -20,7 +20,7 @@ Integrating the YumiMediationSDK Mobile Ads Unity plugin into an app, which you 
 # Download the YumiMediationSDK Unity plugin
 The YumiMediationSDK Unity plugin enables Unity developers to easily serve Yumimobi Ads on Android and iOS apps without having to write Java or Objective-C code. The plugin provides a C# interface for requesting ads that is used by C# scripts in your Unity project. Use the links below to download the Unity package for the plugin or to take a look at its code on GitHub.
 
-[Download the YumiMediationSDK Unity plugin](https://github.com/yumimobi/YumiMediationSDK-Unity/releases/download/4.5.1/YumiMediationSDKPlugin.unitypackage)
+[Download the YumiMediationSDK Unity plugin](https://github.com/yumimobi/YumiMediationSDK-Unity/releases/download/4.6.0/YumiMediationSDKPlugin.unitypackage)
 
 [VIEW SOURCE](https://github.com/yumimobi/YumiMediationSDK-Unity)
 
@@ -130,26 +130,27 @@ Android dependencies:
 
 ```xml
 <androidPackages>
-  <androidPackage spec="com.yumimobi.ads:mediation:4.5.1" />
-  <androidPackage spec="com.yumimobi.ads.mediation:adcolony:4.5.1" />
-  <androidPackage spec="com.yumimobi.ads.mediation:applovin:4.5.1" />
-  <androidPackage spec="com.yumimobi.ads.mediation:atmosplay:4.5.1" />
-  <androidPackage spec="com.yumimobi.ads.mediation:pubnative:4.5.1" />
-  <androidPackage spec="com.yumimobi.ads.mediation:admob:4.5.1" />
-  <androidPackage spec="com.yumimobi.ads.mediation:baidu:4.5.1" />
-  <androidPackage spec="com.yumimobi.ads.mediation:bytedance:4.5.1"/>
-  <androidPackage spec="com.yumimobi.ads.mediation:chartboost:4.5.1" />
-  <androidPackage spec="com.yumimobi.ads.mediation:facebook:4.5.1" />
-  <androidPackage spec="com.yumimobi.ads.mediation:gdt:4.5.1" />
-  <androidPackage spec="com.yumimobi.ads.mediation:inmobi:4.5.1" />
-  <androidPackage spec="com.yumimobi.ads.mediation:inneractive:4.5.1"/>
-  <androidPackage spec="com.yumimobi.ads.mediation:oneway:4.5.1" />
-  <androidPackage spec="com.yumimobi.ads.mediation:vungle:4.5.1" />
-  <androidPackage spec="com.yumimobi.ads.mediation:ironsource:4.5.1" />
-  <androidPackage spec="com.yumimobi.ads.mediation:ksyun:4.5.1" />
-  <androidPackage spec="com.yumimobi.ads.mediation:mintegral:4.5.1" />
-  <androidPackage spec="com.yumimobi.ads.mediation:tapjoy:4.5.1" />
-  <androidPackage spec="com.yumimobi.ads.mediation:unity:4.5.1" />
+  <androidPackage spec="com.yumimobi.ads:mediation:4.6.0" />
+  <androidPackage spec="com.yumimobi.ads.mediation:adcolony:4.6.0" />
+  <androidPackage spec="com.yumimobi.ads.mediation:applovin:4.6.0" />
+  <androidPackage spec="com.yumimobi.ads.mediation:atmosplay:4.6.0" />
+  <androidPackage spec="com.yumimobi.ads.mediation:pubnative:4.6.0" />
+  <androidPackage spec="com.yumimobi.ads.mediation:baidu:4.6.0" />
+  <androidPackage spec="com.yumimobi.ads.mediation:bytedance:4.6.0"/>
+  <androidPackage spec="com.yumimobi.ads.mediation:chartboost:4.6.0" />
+  <androidPackage spec="com.yumimobi.ads.mediation:facebook:4.6.0" />
+  <androidPackage spec="com.yumimobi.ads.mediation:gdt:4.6.0" />
+  <androidPackage spec="com.yumimobi.ads.mediation:inneractive:4.6.0"/>
+  <androidPackage spec="com.yumimobi.ads.mediation:oneway:4.6.0" />
+  <androidPackage spec="com.yumimobi.ads.mediation:ironsource:4.6.0" />
+  <androidPackage spec="com.yumimobi.ads.mediation:ksyun:4.6.0" />
+  <androidPackage spec="com.yumimobi.ads.mediation:tapjoy:4.6.0" />
+  <androidPackage spec="com.yumimobi.ads.mediation:unity:4.6.0" />
+  <!-- The latest admob，inmobi，vungle，mintegral SDK uses Jetpack libraries. please migrate project to AndroidX -->
+  <androidPackage spec="com.yumimobi.ads.mediation:admob:4.6.0" />
+  <androidPackage spec="com.yumimobi.ads.mediation:inmobi:4.6.0" />
+  <androidPackage spec="com.yumimobi.ads.mediation:vungle:4.6.0" />
+  <androidPackage spec="com.yumimobi.ads.mediation:mintegral:4.6.0" />
   <repositories>
       <repository>https://dl.bintray.com/yumimobi/thirdparty/</repository>
       <repository>https://dl.bintray.com/yumimobi/ads/</repository>
@@ -160,6 +161,23 @@ Android dependencies:
   </repositories>
 </androidPackages>
 ```
-e.g., Delete  `admob`, Delete `<androidPackage spec="com.yumimobi.ads.mediation:admob:4.5.1" />`.
+e.g., Delete  `admob`, Delete `<androidPackage spec="com.yumimobi.ads.mediation:admob:4.6.0" />`.
+
+**Migrate project to AndroidX：**
+
+The latest Admob，Inmobi，Vungle，Mintegral Mobile Ads SDK uses Jetpack libraries.
+
+To ensure the Admob，Inmobi，Vungle，Mintegral Mobile Ads SDK are compatible, please at Unity Assets/Android Resolver/Setting selected User Jetifier，As shown below:
+![img](resources/setting.png)
+
+![img](resources/setting1.png)
+
+**Please Force Resolver Again**
+
+![img](resources/setting2.png)
+
+This will rewrite the project SDK binary to use use Jetpack libraries. See [AndroidX migration guide](https://developer.android.com/jetpack/androidx/migrate) for more information about these settings.
+
+<br />
 
 **Note: Unity plugin will auto download the thirdparty network's SDK, you don't need add it by manual.**
