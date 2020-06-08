@@ -118,6 +118,13 @@ Note: if the application does not support multiple languages, you need to config
 
 ![](resources/language_setting.png)
 
+### Add your AppLovin SDK Key
+Go to your Project Settings. Select Info, click on one of the rows of Custom iOS Properties and click the + to add a new row. The key of the new row key should be AppLovinSdkKey and the value.
+```
+<key>AppLovinSdkKey</key>
+  <string>get your applovin sdk key from applovin dash board</string>
+```
+
 ## Deploy Android 
 
 In the Unity editor, select **Assets> Play Services Resolver> Android Resolver>Force Resolve**. The Unity Play Services Resolver library will copy the declared dependencies into the  **Assets/Plugins/Android** directory of your Unity app.
