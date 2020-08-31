@@ -20,7 +20,7 @@ Integrating the YumiMediationSDK Mobile Ads Unity plugin into an app, which you 
 # Download the YumiMediationSDK Unity plugin
 The YumiMediationSDK Unity plugin enables Unity developers to easily serve Yumimobi Ads on Android and iOS apps without having to write Java or Objective-C code. The plugin provides a C# interface for requesting ads that is used by C# scripts in your Unity project. Use the links below to download the Unity package for the plugin or to take a look at its code on GitHub.
 
-[Download the YumiMediationSDK Unity plugin](https://github.com/yumimobi/YumiMediationSDK-Unity/releases/download/4.7.0/YumiMediationSDKPlugin.unitypackage)
+[Download the YumiMediationSDK Unity plugin](https://github.com/yumimobi/YumiMediationSDK-Unity/releases/download/5.0.0/YumiMediationSDKPlugin.unitypackage)
 
 [VIEW SOURCE](https://github.com/yumimobi/YumiMediationSDK-Unity)
 
@@ -56,57 +56,57 @@ iOS dependencies：
 
 ```xml
     <iosPods>
-        <iosPod name="YumiMediationSDK" version="4.7.0" minTargetSdk="9.0">
+        <iosPod name="YumiMediationSDK" version="5.0.0" minTargetSdk="9.0">
             <sources>
                 <source>https://github.com/CocoaPods/Specs</source>
             </sources>
         </iosPod>
         <!-- adapters -->
-        <iosPod name="YumiMediationAdapters/AdColony" version="4.7.0">
+        <iosPod name="YumiMediationAdapters/AdColony" version="5.0.0">
         </iosPod>
-        <iosPod name="YumiMediationAdapters/AdMob" version="4.7.0">
+        <iosPod name="YumiMediationAdapters/AdMob" version="5.0.0">
         </iosPod>
-        <iosPod name="YumiMediationAdapters/Baidu" version="4.7.0">
+        <iosPod name="YumiMediationAdapters/Baidu" version="5.0.0">
         </iosPod>
-        <iosPod name="YumiMediationAdapters/Chartboost" version="4.7.0">
+        <iosPod name="YumiMediationAdapters/Chartboost" version="5.0.0">
         </iosPod>
-        <iosPod name="YumiMediationAdapters/Domob" version="4.7.0">
+        <iosPod name="YumiMediationAdapters/Domob" version="5.0.0">
         </iosPod>
-        <iosPod name="YumiMediationAdapters/Facebook" version="4.7.0">
+        <iosPod name="YumiMediationAdapters/Facebook" version="5.0.0">
         </iosPod>
-        <iosPod name="YumiMediationAdapters/GDT" version="4.7.0">
+        <iosPod name="YumiMediationAdapters/GDT" version="5.0.0">
         </iosPod>
-        <iosPod name="YumiMediationAdapters/InMobi" version="4.7.0">
+        <iosPod name="YumiMediationAdapters/InMobi" version="5.0.0">
         </iosPod>
-        <iosPod name="YumiMediationAdapters/IronSource" version="4.7.0">
+        <iosPod name="YumiMediationAdapters/IronSource" version="5.0.0">
         </iosPod>
-        <iosPod name="YumiMediationAdapters/Unity" version="4.7.0">
+        <iosPod name="YumiMediationAdapters/Unity" version="5.0.0">
         </iosPod>
-        <iosPod name="YumiMediationAdapters/Vungle" version="4.7.0">
+        <iosPod name="YumiMediationAdapters/Vungle" version="5.0.0">
         </iosPod>
-        <iosPod name="YumiMediationAdapters/Mintegral" version="4.7.0">
+        <iosPod name="YumiMediationAdapters/Mintegral" version="5.0.0">
         </iosPod>
-        <iosPod name="YumiMediationAdapters/OneWay" version="4.7.0">
+        <iosPod name="YumiMediationAdapters/OneWay" version="5.0.0">
         </iosPod>
-        <iosPod name="YumiMediationAdapters/AtmosplayAds" version="4.7.0">
+        <iosPod name="YumiMediationAdapters/AtmosplayAds" version="5.0.0">
         </iosPod>
-        <iosPod name="YumiMediationAdapters/TapjoySDK" version="4.7.0">
+        <iosPod name="YumiMediationAdapters/TapjoySDK" version="5.0.0">
         </iosPod>
-        <iosPod name="YumiMediationAdapters/InneractiveAdSDK" version="4.7.0">
+        <iosPod name="YumiMediationAdapters/InneractiveAdSDK" version="5.0.0">
         </iosPod>
-        <iosPod name="YumiMediationAdapters/PubNative" version="4.7.0">
+        <iosPod name="YumiMediationAdapters/PubNative" version="5.0.0">
         </iosPod>
-        <iosPod name="YumiMediationAdapterBytedance" version="4.7.0">
+        <iosPod name="YumiMediationAdapterBytedance" version="5.0.0">
         </iosPod>
-        <iosPod name="YumiMediationAdapterAppLovin" version="4.7.0">
+        <iosPod name="YumiMediationAdapterAppLovin" version="5.0.0">
         </iosPod>
         <!-- debugCenter -->
-        <iosPod name="YumiMediationDebugCenter-iOS" version="4.7.0">
+        <iosPod name="YumiMediationDebugCenter-iOS" version="5.0.0">
         </iosPod>
     </iosPods>
 ```
 
-e.g., Delete `AdMob`, Delete `<iosPod name="YumiMediationAdapters/AdMob" version="4.7.0"></iosPod>`  
+e.g., Delete `AdMob`, Delete `<iosPod name="YumiMediationAdapters/AdMob" version="5.0.0"></iosPod>`  
 
 Complete the above procedure, Open **xcworkspace** project.
 
@@ -137,27 +137,27 @@ Android dependencies:
 
 ```xml
 <androidPackages>
-  <androidPackage spec="com.yumimobi.ads:mediation:4.7.0" />
-  <androidPackage spec="com.yumimobi.ads.mediation:adcolony:4.7.0" />
-  <androidPackage spec="com.yumimobi.ads.mediation:applovin:4.7.0" />
-  <androidPackage spec="com.yumimobi.ads.mediation:atmosplay:4.7.0" />
-  <androidPackage spec="com.yumimobi.ads.mediation:pubnative:4.7.0" />
-  <androidPackage spec="com.yumimobi.ads.mediation:baidu:4.7.0" />
-  <androidPackage spec="com.yumimobi.ads.mediation:bytedance:4.7.0"/>
-  <androidPackage spec="com.yumimobi.ads.mediation:chartboost:4.7.0" />
-  <androidPackage spec="com.yumimobi.ads.mediation:facebook:4.7.0" />
-  <androidPackage spec="com.yumimobi.ads.mediation:gdt:4.7.0" />
-  <androidPackage spec="com.yumimobi.ads.mediation:inneractive:4.7.0"/>
-  <androidPackage spec="com.yumimobi.ads.mediation:oneway:4.7.0" />
-  <androidPackage spec="com.yumimobi.ads.mediation:ironsource:4.7.0" />
-  <androidPackage spec="com.yumimobi.ads.mediation:ksyun:4.7.0" />
-  <androidPackage spec="com.yumimobi.ads.mediation:tapjoy:4.7.0" />
-  <androidPackage spec="com.yumimobi.ads.mediation:unity:4.7.0" />
+  <androidPackage spec="com.yumimobi.ads:mediation:5.0.0" />
+  <androidPackage spec="com.yumimobi.ads.mediation:adcolony:5.0.0" />
+  <androidPackage spec="com.yumimobi.ads.mediation:applovin:5.0.0" />
+  <androidPackage spec="com.yumimobi.ads.mediation:atmosplay:5.0.0" />
+  <androidPackage spec="com.yumimobi.ads.mediation:pubnative:5.0.0" />
+  <androidPackage spec="com.yumimobi.ads.mediation:baidu:5.0.0" />
+  <androidPackage spec="com.yumimobi.ads.mediation:bytedance:5.0.0"/>
+  <androidPackage spec="com.yumimobi.ads.mediation:chartboost:5.0.0" />
+  <androidPackage spec="com.yumimobi.ads.mediation:facebook:5.0.0" />
+  <androidPackage spec="com.yumimobi.ads.mediation:gdt:5.0.0" />
+  <androidPackage spec="com.yumimobi.ads.mediation:inneractive:5.0.0"/>
+  <androidPackage spec="com.yumimobi.ads.mediation:oneway:5.0.0" />
+  <androidPackage spec="com.yumimobi.ads.mediation:ironsource:5.0.0" />
+  <androidPackage spec="com.yumimobi.ads.mediation:ksyun:5.0.0" />
+  <androidPackage spec="com.yumimobi.ads.mediation:tapjoy:5.0.0" />
+  <androidPackage spec="com.yumimobi.ads.mediation:unity:5.0.0" />
   <!-- The latest admob，inmobi，vungle，mintegral SDK uses Jetpack libraries. please migrate project to AndroidX -->
-  <androidPackage spec="com.yumimobi.ads.mediation:admob:4.7.0" />
-  <androidPackage spec="com.yumimobi.ads.mediation:inmobi:4.7.0" />
-  <androidPackage spec="com.yumimobi.ads.mediation:vungle:4.7.0" />
-  <androidPackage spec="com.yumimobi.ads.mediation:mintegral:4.7.0" />
+  <androidPackage spec="com.yumimobi.ads.mediation:admob:5.0.0" />
+  <androidPackage spec="com.yumimobi.ads.mediation:inmobi:5.0.0" />
+  <androidPackage spec="com.yumimobi.ads.mediation:vungle:5.0.0" />
+  <androidPackage spec="com.yumimobi.ads.mediation:mintegral:5.0.0" />
   <repositories>
       <repository>https://dl.bintray.com/yumimobi/thirdparty/</repository>
       <repository>https://dl.bintray.com/yumimobi/ads/</repository>
@@ -168,7 +168,7 @@ Android dependencies:
   </repositories>
 </androidPackages>
 ```
-e.g., Delete  `admob`, Delete `<androidPackage spec="com.yumimobi.ads.mediation:admob:4.7.0" />`.
+e.g., Delete  `admob`, Delete `<androidPackage spec="com.yumimobi.ads.mediation:admob:5.0.0" />`.
 
 **Migrate project to AndroidX：**
 
